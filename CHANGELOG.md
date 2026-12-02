@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.3](https://github.com/KristjanESPERANTO/MMM-Mastodon/compare/v0.1.2...v0.1.3) (2026-12-02)
+
+### Added
+
+* **config:** add module config schema ([adb0d07](https://github.com/KristjanESPERANTO/MMM-Mastodon/commit/adb0d07647b32b0d969e813d248b3036aa564043))
+
+### Fixed
+
+* **cspell:** update words list for spell checking ([6b8be85](https://github.com/KristjanESPERANTO/MMM-Mastodon/commit/6b8be85e42a7553db2bf3af31974139e428e0897))
+
+### Chores
+
+* update devDependencies ([c892048](https://github.com/KristjanESPERANTO/MMM-Mastodon/commit/c8920488d665b2570adb2fa16f79c3685991f34f))
+
 ## [0.1.2](https://github.com/KristjanESPERANTO/MMM-Mastodon/compare/v0.1.1...v0.1.2) (2026-09-08)
 
 ### Added
