@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["instanceUrl", "accessToken"],
+  "properties": {
+    "instanceUrl": {
+      "type": "string",
+      "format": "uri",
+      "default": "",
+      "description": "Base URL of the Mastodon instance"
+    },
+    "accessToken": {
+      "type": "string",
+      "default": "",
+      "description": "Mastodon access token with read scope"
+    },
+    "feedType": {
+      "type": "string",
+      "enum": ["home", "hashtag", "profile"],
+      "default": "home",
+      "description": "Timeline endpoint to read"
+    },
+    "hashtag": {
+      "type": "string",
+      "default": "opensource",
+      "description": "Hashtag for hashtag feeds; omit the leading hash"
+    },
+    "profileAcct": {
+      "type": "string",
+      "default": "",
+      "description": "Mastodon account handle such as user@example.com"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 10,
+      "description": "Maximum number of statuses to display"
+    },
+    "updateInterval": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 300000,
+      "description": "Refresh interval in milliseconds"
+    },
+    "showMedia": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show attached images and videos"
+    },
+    "dateFormat": {
+      "type": "string",
+      "enum": ["relative", "absolute"],
+      "default": "relative",
+      "description": "Timestamp display format"
+    },
+    "hideReplies": {
+      "type": "boolean",
+      "default": true,
+      "description": "Exclude reply posts"
+    },
+    "showQrCode": {
+      "type": "boolean",
+      "default": true,
+      "description": "Render a QR code linking to each post"
+    },
+    "qrCodeSize": {
+      "type": "integer",
+      "minimum": 64,
+      "default": 128,
+      "description": "QR code width and height in pixels"
+    },
+    "maxLinkLength": {
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "boolean",
+          "const": false
+        }
+      ],
+      "default": 30,
+      "description": "Maximum link text length; 0 hides text and false leaves links unchanged"
+    },
+    "rotatePosts": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show one post at a time and rotate through results"
+    },
+    "rotationInterval": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 15000,
+      "description": "Post rotation interval in milliseconds"
+    }
+  }
+}
